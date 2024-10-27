@@ -8,7 +8,7 @@
 | Warrenty   | 5 years  |   |  | Yes |
 | Shape of machine   | square  | Yes  |   |  |
 | Maintenance    | Low cost | Yea  |  |   |
-| Type of machine   | Metal  | Yes  |  |  |
+| Noice of machine  | minimal | Yes  |  |  |
 | Quality of machine  | Good  | Yes  |  |   |
 | Weight of machine  | 3kg  |  |   | Yes |
 | Portable   | Yes  | Yes  |   |   |
