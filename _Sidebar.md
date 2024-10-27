@@ -24,3 +24,6 @@
 
 Problem Definition
 1.1
+The goal is to design and develop a wire bending machine that can automate the process of bending wires into specific shapes with high precision. The machine should be capable of meeting various industrial requirements by producing bends accurately, efficiently, and within the desired time frame.
+
+1.2
