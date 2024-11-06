@@ -17,3 +17,9 @@ Concept Design
 | 6    | sensor   |     |    |    |  IR sensor  |
 |  7    |    |     |   |    |   |
 
+
+
+
+Function tree
+
+![WhatsApp Image 2024-11-06 at 22 25 30_0273d7ba](https://github.com/user-attachments/assets/28fdc4f4-92e9-4e3a-861f-dde36ce15f74)
