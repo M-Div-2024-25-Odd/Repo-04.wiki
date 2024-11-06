@@ -1,4 +1,5 @@
 
+Functional clustring
 ![WhatsApp Image 2024-11-06 at 22 25 29_b9966250](https://github.com/user-attachments/assets/3da335a6-cfe2-4526-a79c-c82bf0c79eed)
 
 
