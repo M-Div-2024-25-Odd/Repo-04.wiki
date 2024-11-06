@@ -17,7 +17,7 @@
 | What are the different shape that machin can cut  | Square,Circle | Yes  |   |  |
 | Security   | Child sequrity , guesture |   | Yes  |   |
 | Indicators | Led lights |  | Yes |   |
-| Coating of Wire   | Nylon ,silicon,rubber  | yes  | |   |
+| delivery time  | fast production  | yes  | |   |
 | Speed of the machine can work  | Normal |yes  | |  |
 | Row 20   | Data 77  | Data 78  | Data 79  | ta 80  |
 | Row 21   | Data 81  | Data 82  | Data 83  | Data 84  |
