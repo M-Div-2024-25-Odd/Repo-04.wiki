@@ -4,22 +4,21 @@
 | Size of wire to bend  | 1mm,2mm |   |   | Yes |
 | Type of wire  | Any wire   | Yes  |   |   |
 | Automatic/ Manual    | Automatic |   | Yes |   |
-| Colour of machine| Light colour | Yes  |   |   |
+| Colour of machine|Any colour | Yes  |   |   |
 | Warrenty   | 5 years  |   |  | Yes |
-| Shape of machine   | square  | Yes  |   |  |
+| Shape of machine   | square  |   |   |  Yes|
 | Maintenance    | Low cost | Yea  |  |   |
 | Noice of machine  | minimal | Yes  |  |  |
-| Quality of machine  | Good  | Yes  |  |   |
-| Weight of machine  | 3kg  |  |   | Yes |
+| Quality of machine  | Long lasting | Yes  |  |   |
+| Weight of machine  | 1kg  |  |   | Yes |
 | Portable   | Yes  | Yes  |   |   |
 | How many machine  | ONE  | |   | Yes  |
-| Display  | Yes| Yes |  |   |
-| What are the different shape that machin can cut  | Square,Circle | Yes  |   |  |
-| Security   | Child sequrity , guesture |   | Yes  |   |
+| Display  | Digital| Yes |  |   |
+| What are the different shape that machin can cut  | Square,Circle |   |Yes   |  |
 | Indicators | Led lights |  | Yes |   |
 | delivery time  | fast production  | yes  | |   |
 | Speed of the machine can work  | Normal |yes  | |  |
-| Row 20   | Data 77  | Data 78  | Data 79  | ta 80  |
+| Power consumption  | Low  | Yes  |   |   |
 | Row 21   | Data 81  | Data 82  | Data 83  | Data 84  |
 
 Problem Definition:
