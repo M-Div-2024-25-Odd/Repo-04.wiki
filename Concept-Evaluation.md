@@ -20,6 +20,7 @@
 
 Concepts
 
+![WhatsApp Image 2024-11-07 at 09 36 10_a0827753](https://github.com/user-attachments/assets/b96bbd59-eaed-487e-9681-2e38d966c73d)
 
 
 
