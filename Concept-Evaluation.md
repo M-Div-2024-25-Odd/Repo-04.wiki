@@ -17,3 +17,21 @@
 | Score(+)   |     |    |  2 |    1  |  6  |
 | Score(-)   |   |   |  2 |   2|  0 |
 | Total| |  | 0 |  1| 6 |
+
+Concepts
+
+
+
+
+
+
+
+
+
+
+
+
+Justifications for score given
+
+
+![WhatsApp Image 2024-11-07 at 09 33 38_679527d3](https://github.com/user-attachments/assets/16cbc2ae-a3d2-4d50-adfc-22440bad9ff4)
