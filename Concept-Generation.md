@@ -1,1 +1,39 @@
 4.1 Function Tree
+
+
+
+
+
+
+
+
+
+
+
+
+
+4.2 Morphological chart
+
+
+
+
+
+
+
+
+
+
+
+4.3 Generated Concepts
+
+
+
+
+
+
+
+
+
+
+
+
