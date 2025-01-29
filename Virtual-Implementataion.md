@@ -21,9 +21,8 @@ Flow Chart
 
 Bill of Material
 
+![WhatsApp Image 2025-01-29 at 08 45 43_37816945](https://github.com/user-attachments/assets/fff0298f-97f8-405e-901c-1328e77f6601)
 
-
-Mechanism and Resource Specification
 
  
 
